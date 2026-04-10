@@ -1,0 +1,13 @@
+{
+  "name": "kpi1",
+  "version": "1.0.0",
+  "description": "Simple KPI system for university digital technologies center",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "fs-extra": "^11.3.1"
+  }
+}
