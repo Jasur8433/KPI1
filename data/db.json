@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "login": "admin",
+      "password": "admin123",
+      "name": "Администратор",
+      "role": "администратор"
+    },
+    {
+      "id": 2,
+      "login": "manager",
+      "password": "manager123",
+      "name": "Руководитель отдела",
+      "role": "руководитель"
+    },
+    {
+      "id": 3,
+      "login": "employee",
+      "password": "employee123",
+      "name": "Сотрудник",
+      "role": "сотрудник"
+    }
+  ],
+  "employees": [
+    {
+      "id": 101,
+      "name": "Алишер Каримов",
+      "position": "Backend разработчик",
+      "department": "Центр цифровых технологий"
+    },
+    {
+      "id": 102,
+      "name": "Дилноза Рахимова",
+      "position": "Frontend разработчик",
+      "department": "Центр цифровых технологий"
+    },
+    {
+      "id": 103,
+      "name": "Улугбек Салимов",
+      "position": "Системный администратор",
+      "department": "Инфраструктура"
+    }
+  ],
+  "kpiDefinitions": [
+    {
+      "id": 201,
+      "name": "Выполненные задачи",
+      "operator": ">=",
+      "targetValue": 10,
+      "points": 20,
+      "period": "2026-04"
+    },
+    {
+      "id": 202,
+      "name": "Ответ на заявки (часы)",
+      "operator": "<=",
+      "targetValue": 2,
+      "points": 20,
+      "period": "2026-04"
+    },
+    {
+      "id": 203,
+      "name": "Uptime системы (%)",
+      "operator": ">=",
+      "targetValue": 99,
+      "points": 20,
+      "period": "2026-04"
+    }
+  ],
+  "kpiEntries": [
+    {
+      "id": 301,
+      "employeeId": 101,
+      "kpiId": 201,
+      "value": 12,
+      "comment": "План перевыполнен",
+      "createdAt": "2026-04-01T08:00:00.000Z"
+    },
+    {
+      "id": 302,
+      "employeeId": 101,
+      "kpiId": 202,
+      "value": 1.5,
+      "comment": "Быстрая обработка заявок",
+      "createdAt": "2026-04-01T08:05:00.000Z"
+    },
+    {
+      "id": 303,
+      "employeeId": 102,
+      "kpiId": 201,
+      "value": 9,
+      "comment": "Почти достиг цели",
+      "createdAt": "2026-04-01T08:10:00.000Z"
+    },
+    {
+      "id": 304,
+      "employeeId": 102,
+      "kpiId": 203,
+      "value": 99.3,
+      "comment": "Стабильная работа",
+      "createdAt": "2026-04-01T08:15:00.000Z"
+    },
+    {
+      "id": 305,
+      "employeeId": 103,
+      "kpiId": 202,
+      "value": 2.7,
+      "comment": "Есть задержки",
+      "createdAt": "2026-04-01T08:20:00.000Z"
+    },
+    {
+      "id": 306,
+      "employeeId": 103,
+      "kpiId": 203,
+      "value": 98.7,
+      "comment": "Ниже цели",
+      "createdAt": "2026-04-01T08:25:00.000Z"
+    }
+  ]
+}
